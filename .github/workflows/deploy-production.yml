@@ -42,11 +42,5 @@ jobs:
     - name: Install Vercel CLI
       run: npm install --global vercel@latest
 
-    - name: Pull Vercel production environment
-      run: vercel pull --yes --environment=production
-
-    - name: Build project artifacts
-      run: vercel build --prod
-
     - name: Deploy to Vercel production
-      run: vercel deploy --prebuilt --prod
+      run: vercel deploy --prod --yes
