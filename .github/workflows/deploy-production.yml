@@ -1,25 +1,19 @@
-name: Deploy to Production
+name: CI
 
 on:
   push:
+    branches: [ main ]
+  pull_request:
     branches: [ main ]
   workflow_dispatch:
 
 permissions:
   contents: read
-  deployments: write
 
 jobs:
-  deploy:
+  checks:
+    name: Lint and test
     runs-on: ubuntu-latest
-    environment:
-      name: production
-      url: https://ceodev.vercel.app
-    env:
-      VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
-      VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
-      VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
-
     steps:
     - name: Checkout code
       uses: actions/checkout@v4
@@ -38,9 +32,3 @@ jobs:
 
     - name: Run tests
       run: npm test
-
-    - name: Install Vercel CLI
-      run: npm install --global vercel@latest
-
-    - name: Deploy to Vercel production
-      run: vercel deploy --prod --yes
