@@ -11,10 +11,10 @@ import { Footer } from '@/components/Footer'
 
 export const metadata: Metadata = {
   title: 'About Emmanuel Chukwuka Ogugua',
-  description: 'About Emmanuel Chukwuka Ogugua, an IT support and operations professional in Enugu, Nigeria. Co-Founder and Executive Director of CEOTR Limited and Founder of PoshPOULE Farms Ltd.',
+  description: 'About Emmanuel Chukwuka Ogugua, an IT support and operations professional in Abuja, Nigeria. Co-Founder and Executive Director of CEOTR Limited and Founder of PoshPOULE Farms Ltd.',
   keywords: [
     'About Emmanuel Ogugua', 'IT Support', 'Project Coordination', 'Business Operations',
-    'CEOTR Limited', 'PoshPOULE Farms', 'Enugu', 'Remote Work'
+    'CEOTR Limited', 'PoshPOULE Farms', 'Abuja', 'Remote Work'
   ],
   openGraph: {
     title: 'About Emmanuel Chukwuka Ogugua - IT Support & Project Coordination',
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'About Emmanuel Chukwuka Ogugua - IT Support & Project Coordination',
-    description: 'IT support, websites for small businesses, and project coordination from Enugu, Nigeria.',
+    description: 'IT support, websites for small businesses, and project coordination from Abuja, Nigeria.',
   },
 }
 

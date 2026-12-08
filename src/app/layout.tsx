@@ -23,10 +23,10 @@ export const metadata: Metadata = {
     default: 'Emmanuel Chukwuka Ogugua - IT Support, Project Coordination & Business Operations',
     template: '%s | Emmanuel Chukwuka Ogugua'
   },
-  description: 'IT support, websites for small businesses, and project coordination. Emmanuel Chukwuka Ogugua is Co-Founder and Executive Director of CEOTR Limited and Founder of PoshPOULE Farms Ltd, based in Enugu, Nigeria and open to remote work.',
+  description: 'IT support, websites for small businesses, and project coordination. Emmanuel Chukwuka Ogugua is Co-Founder and Executive Director of CEOTR Limited and Founder of PoshPOULE Farms Ltd, based in Abuja, Nigeria and open to remote work.',
   keywords: [
     'IT Support', 'Project Coordination', 'Business Operations', 'Small Business Websites',
-    'Emmanuel Ogugua', 'CEOTR Limited', 'PoshPOULE Farms', 'Enugu', 'Remote IT Support',
+    'Emmanuel Ogugua', 'CEOTR Limited', 'PoshPOULE Farms', 'Abuja', 'Remote IT Support',
     'Portfolio', 'Computer Support', 'Website Updates'
   ],
   authors: [{ name: 'Emmanuel Chukwuka Ogugua' }],
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Emmanuel Chukwuka Ogugua - IT Support, Project Coordination & Business Operations',
-    description: 'IT support, websites for small businesses, and project coordination from Enugu, Nigeria. Open to remote work.',
+    description: 'IT support, websites for small businesses, and project coordination from Abuja, Nigeria. Open to remote work.',
     images: ['/images/og-image.png'],
     creator: '@emmachuka',
   },
@@ -126,7 +126,7 @@ export default function RootLayout({
               ],
               address: {
                 '@type': 'PostalAddress',
-                addressLocality: 'Enugu',
+                addressLocality: 'Abuja',
                 addressCountry: 'Nigeria'
               },
               knowsAbout: [
@@ -142,7 +142,7 @@ export default function RootLayout({
                 name: 'IT Support and Project Coordination',
                 occupationLocation: {
                   '@type': 'City',
-                  name: 'Enugu, Nigeria'
+                  name: 'Abuja, Nigeria'
                 }
               },
               alumniOf: {

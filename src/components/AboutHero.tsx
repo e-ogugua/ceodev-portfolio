@@ -26,7 +26,7 @@ export function AboutHero() {
 
             <div className="space-y-1.5 text-sm text-slate-300 leading-relaxed">
               <p>
-                I am an IT support and operations professional in Enugu, Nigeria, open to remote work. I am Co-Founder and Executive Director of CEOTR Limited and Founder of PoshPOULE Farms Ltd.
+                I am an IT support and operations professional in Abuja, Nigeria, open to remote work. I am Co-Founder and Executive Director of CEOTR Limited and Founder of PoshPOULE Farms Ltd.
               </p>
 
               <p>
