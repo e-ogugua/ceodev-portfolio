@@ -124,7 +124,7 @@ export function Footer() {
             </div>
 
             <div className="text-slate-400 text-sm">
-              <p className="font-medium">Enugu, Nigeria</p>
+              <p className="font-medium">Abuja, Nigeria</p>
               <a href="tel:+2348064508595" className="hover:text-white transition-colors duration-200 font-medium">
                 +234 806 450 8595
               </a>

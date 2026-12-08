@@ -66,7 +66,7 @@ describe('Footer', () => {
   it('displays contact information', () => {
     render(<Footer />)
 
-    expect(screen.getByText('Enugu, Nigeria')).toBeInTheDocument()
+    expect(screen.getByText('Abuja, Nigeria')).toBeInTheDocument()
     expect(screen.getByText('+234 806 450 8595')).toBeInTheDocument()
     expect(screen.getByText('e.ogugua.dev@gmail.com')).toBeInTheDocument()
   })

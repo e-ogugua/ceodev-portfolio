@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description: 'IT support, websites for small businesses, project coordination, and business operations support from Emmanuel Chukwuka Ogugua.',
   keywords: [
     'IT Support', 'Small Business Websites', 'Project Coordination', 'Business Operations',
-    'Emmanuel Ogugua', 'Remote Support', 'Enugu'
+    'Emmanuel Ogugua', 'Remote Support', 'Abuja'
   ],
   openGraph: {
     title: 'Services - Emmanuel Chukwuka Ogugua',
