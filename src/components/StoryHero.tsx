@@ -25,11 +25,11 @@ export function StoryHero() {
 
             <div className="space-y-6 text-lg text-slate-300 leading-relaxed">
               <p>
-                Journey through my evolution from a curious kid with a passion for problem-solving to becoming a software engineer and business strategist. Each chapter represents a pivotal moment in my development.
+                A look at how curiosity about how things work turned into IT support, project coordination, and founder-led operations.
               </p>
 
               <p>
-                From my early fascination with technology and hacking in the 2000s, to leading group projects at university, to becoming a road biking enthusiast and strategic leader in business - every experience has shaped who I am today.
+                From early technical work in the 2000s, through university projects, to coordinating work at CEOTR Limited and PoshPOULE Farms, each stretch of experience still shapes how I support people and projects.
               </p>
 
               <p>

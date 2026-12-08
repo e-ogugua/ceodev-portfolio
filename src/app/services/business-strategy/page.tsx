@@ -6,8 +6,8 @@ import { DynamicServiceContactForm } from '@/components/DynamicComponents'
 import { Footer } from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'Business Strategy Services | Emmanuel Chukwuka Ogugua',
-  description: 'Strategic business consulting services including growth strategy, market analysis, and digital transformation planning.',
+  title: 'Project Coordination | Emmanuel Chukwuka Ogugua',
+  description: 'Project coordination: planning, deadlines, contractors, client communication, and follow-through.',
 }
 
 export default function BusinessStrategyPage() {
@@ -33,15 +33,14 @@ export default function BusinessStrategyPage() {
             </div>
 
             <h1 className="text-4xl sm:text-5xl font-bold text-white mb-6">
-              Business Strategy
+              Project
               <span className="block text-transparent bg-clip-text bg-gradient-to-r from-green-600 to-blue-600">
-                Consulting
+                Coordination
               </span>
             </h1>
 
             <p className="text-xl text-slate-300 mb-12 max-w-2xl mx-auto leading-relaxed">
-              Strategic guidance for business growth, digital transformation,
-              and market positioning to achieve sustainable success.
+              Planning the work, coordinating people and contractors, and keeping client communication and documentation moving.
             </p>
           </div>
         </section>

@@ -7,7 +7,7 @@ import { Footer } from '@/components/Footer'
 
 export const metadata: Metadata = {
   title: 'Business Ventures & Portfolio - Emmanuel Chukwuka Ogugua',
-  description: 'Explore Emmanuel Chukwuka Ogugua\'s comprehensive portfolio featuring 6 successful business ventures including Emmdra Empire, PoshPOULE Farms, CEOTR Ltd, Zereth Foods, Roka Table Water, and CEOWrites. Also discover 6 innovative software projects including EmmanuelOS SWART Dashboard, FarmTrack, Bible Game Hub, FinanceFlow Pro, CodeMentor Academy, and Jepligom Ministry Portal.',
+  description: 'Ventures and web projects from Emmanuel Chukwuka Ogugua, Co-Founder of CEOTR Limited and Founder of PoshPOULE Farms Ltd, including IT support work and websites for small businesses.',
   keywords: [
     'Business Ventures', 'Software Portfolio', 'Emmanuel Ogugua Projects',
     'Emmdra Empire', 'PoshPOULE Farms', 'CEOTR Ltd', 'Zereth Foods', 'Roka Table Water', 'CEOWrites',
@@ -17,13 +17,13 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: 'Business Ventures & Portfolio - Emmanuel Chukwuka Ogugua',
-    description: 'Comprehensive showcase of business ventures and software engineering projects by Emmanuel Chukwuka Ogugua. View 6 successful entrepreneurial ventures and 6 innovative web applications.',
+    description: 'Ventures and web projects from Emmanuel Chukwuka Ogugua, including CEOTR Limited and PoshPOULE Farms Ltd.',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Business Ventures & Portfolio - Emmanuel Chukwuka Ogugua',
-    description: 'Comprehensive showcase of business ventures and software engineering projects by Emmanuel Chukwuka Ogugua.',
+    description: 'Ventures and web projects from Emmanuel Chukwuka Ogugua, including CEOTR Limited and PoshPOULE Farms Ltd.',
   },
 }
 

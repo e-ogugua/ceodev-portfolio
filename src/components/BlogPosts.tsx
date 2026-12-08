@@ -8,7 +8,7 @@ const blogPosts = [
   {
     id: 1,
     title: 'Bridging the Gap: From Logic Gates to Leadership',
-    excerpt: 'A narrative piece detailing my transition and growth from a technical role to leading businesses like CEOTR and PoshPOULE, highlighting key lessons learned in merging technical acumen with strategic leadership.',
+    excerpt: 'The same patience used to debug a system became useful at CEOTR and PoshPOULE, where the work had to solve a real problem for someone.',
     category: 'Personal Journey',
     readTime: '8 min read',
     publishedDate: '2024-01-15',
@@ -44,7 +44,7 @@ Have you experienced a similar journey bridging different disciplines? Share you
   {
     id: 2,
     title: 'Beyond the Screen: How Gardening Sharpens My Problem-Solving Skills',
-    excerpt: 'This post leverages my "Gardening is my therapy" fact. Explore the surprising parallels between nurturing a garden and debugging code or growing a business.',
+    excerpt: 'A stuck bug sent me out to the farm, where watching how water moved through the soil pointed back to a setup problem rather than the code in front of me.',
     category: 'Personal Growth',
     readTime: '8 min read',
     publishedDate: '2024-01-10',
@@ -75,7 +75,7 @@ These days, when I hit a wall in my projects, I don't panic. I step away, get my
   {
     id: 3,
     title: 'The Digital Farmer: Leveraging Tech for Sustainable Agriculture (Lessons from PoshPOULE)',
-    excerpt: 'Dive into my experience with PoshPOULE Farms Ltd. Discuss specific technologies or strategic approaches for making organic farming more efficient and sustainable.',
+    excerpt: 'At PoshPOULE Farms, simple digital records and a few sensors replaced guesswork so day-to-day decisions followed what the farm was actually doing.',
     category: 'Business Strategy',
     readTime: '12 min read',
     publishedDate: '2024-01-08',
@@ -185,7 +185,7 @@ In a world overflowing with tech choices, simplicity wins. These tools keep me m
   {
     id: 5,
     title: 'From Byte to Brand: Crafting a Compelling Identity in the Digital Age',
-    excerpt: 'Share insights into building strong brand narratives and identities for new ventures. Draw on your experience in business development and strategic partnerships from CEOTR Limited.',
+    excerpt: 'At CEOTR Limited, a brand has been the promise people feel in the work itself, not a logo decided in a meeting.',
     category: 'Brand Strategy',
     readTime: '11 min read',
     publishedDate: '2024-01-03',
@@ -244,7 +244,7 @@ Build from truth. Speak with clarity. Let your digital presence reflect the valu
   {
     id: 6,
     title: 'Navigating Unstructured Environments: Lessons from the Nupe Cultural Resource Centre',
-    excerpt: 'Reflect on your experience in Niger State. Discuss challenges you faced in less structured IT and administrative roles and the creative, flexible problem-solving strategies you employed.',
+    excerpt: 'At the Nupe Cultural Resource Centre in Bida, small shared records and tools helped more than a process people were never going to follow.',
     category: 'Leadership',
     readTime: '14 min read',
     publishedDate: '2024-01-01',

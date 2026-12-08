@@ -6,8 +6,8 @@ import { DynamicServiceContactForm } from '@/components/DynamicComponents'
 import { Footer } from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'Training Services | Emmanuel Chukwuka Ogugua',
-  description: 'Professional training and workshops on web development, business strategy, and leadership skills.',
+  title: 'Business Operations | Emmanuel Chukwuka Ogugua',
+  description: 'Business operations support: records, budgets, procurement, and day-to-day administration.',
 }
 
 export default function TrainingPage() {
@@ -33,15 +33,14 @@ export default function TrainingPage() {
           </div>
 
           <h1 className="text-4xl sm:text-5xl font-bold text-white mb-6">
-            Professional
+            Business
             <span className="block text-transparent bg-clip-text bg-gradient-to-r from-orange-600 to-red-600">
-              Training
+              Operations
             </span>
           </h1>
 
           <p className="text-xl text-slate-300 mb-12 max-w-2xl mx-auto leading-relaxed">
-            Empower your team with comprehensive training programs covering modern web development,
-            strategic thinking, and leadership skills.
+            Help with records, budgets, procurement, and the everyday administration that keeps a small operation moving.
           </p>
         </div>
       </section>

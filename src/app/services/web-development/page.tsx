@@ -6,8 +6,8 @@ import { DynamicServiceContactForm } from '@/components/DynamicComponents'
 import { Footer } from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'Web Development Services | Emmanuel Chukwuka Ogugua',
-  description: 'Professional web development services including full-stack development, responsive design, and modern web technologies.',
+  title: 'Websites for Small Businesses | Emmanuel Chukwuka Ogugua',
+  description: 'Websites and content updates for small businesses, built with HTML, CSS, and basic JavaScript.',
 }
 
 export default function WebDevelopmentPage() {
@@ -33,15 +33,14 @@ export default function WebDevelopmentPage() {
             </div>
 
             <h1 className="text-4xl sm:text-5xl font-bold text-white mb-6">
-              Web Development
+              Websites for
               <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600">
-                Services
+                Small Businesses
               </span>
             </h1>
 
             <p className="text-xl text-slate-300 mb-12 max-w-2xl mx-auto leading-relaxed">
-              Crafting exceptional digital experiences through modern web technologies,
-              responsive design, and scalable architectures.
+              Clear, practical websites and page updates for small businesses, using HTML, CSS, and basic JavaScript.
             </p>
           </div>
         </section>

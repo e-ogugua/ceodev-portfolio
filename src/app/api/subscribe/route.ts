@@ -98,7 +98,7 @@ export async function POST(request: NextRequest) {
 
             <div style="text-align: center; margin-top: 30px; padding-top: 20px; border-top: 1px solid #475569;">
               <p style="color: #64748b; font-size: 14px;">
-                Software Engineer & Business Strategist
+                IT Support · Project Coordination · Business Operations
               </p>
             </div>
           </div>

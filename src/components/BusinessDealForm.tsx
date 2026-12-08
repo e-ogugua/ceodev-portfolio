@@ -247,8 +247,8 @@ export function BusinessDealForm({
                 <AlertCircle className="w-5 h-5 text-red-400 mr-3 flex-shrink-0" />
                 <span className="text-red-400">
                   Failed to send message. Please try again or contact me directly at{' '}
-                  <a href="mailto:emmachuka@gmail.com" className="underline">
-                    emmachuka@gmail.com
+                  <a href="mailto:e.ogugua.dev@gmail.com" className="underline">
+                    e.ogugua.dev@gmail.com
                   </a>
                 </span>
                 <button
@@ -391,11 +391,10 @@ export function BusinessDealForm({
                   className="w-full px-4 py-3 bg-slate-800/50 border border-slate-700/50 rounded-lg text-white focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
                 >
                   <option value="">Select budget range</option>
-                  <option value="under-10k">Under $10,000</option>
-                  <option value="10k-50k">$10,000 - $50,000</option>
-                  <option value="50k-100k">$50,000 - $100,000</option>
-                  <option value="100k-500k">$100,000 - $500,000</option>
-                  <option value="over-500k">$500,000+</option>
+                  <option value="one-task">A single task or fix</option>
+                  <option value="ongoing">Ongoing support</option>
+                  <option value="project">A defined project</option>
+                  <option value="discuss">Let&apos;s discuss</option>
                 </select>
               </div>
 
@@ -495,11 +494,10 @@ export function BusinessDealForm({
                   className="w-full px-4 py-3 bg-slate-800/50 border border-slate-700/50 rounded-lg text-white focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent"
                 >
                   <option value="">Select investment range</option>
-                  <option value="under-100k">Under $100,000</option>
-                  <option value="100k-500k">$100,000 - $500,000</option>
-                  <option value="500k-1m">$500,000 - $1M</option>
-                  <option value="1m-5m">$1M - $5M</option>
-                  <option value="over-5m">$5M+</option>
+                  <option value="one-task">A single task or fix</option>
+                  <option value="ongoing">Ongoing support</option>
+                  <option value="project">A defined project</option>
+                  <option value="discuss">Let&apos;s discuss</option>
                 </select>
               </div>
 

@@ -23,10 +23,10 @@ const storyChapters = [
   },
   {
     id: 3,
-    title: 'The Hacking Years',
+    title: 'Technical Foundations',
     year: '2010s',
     image: '/images/aboutImage3EarlyHackingYrs.webp',
-    story: 'My teenage years were defined by deep dives into cybersecurity and ethical hacking. I learned about system vulnerabilities, network security, and the ethical responsibility that comes with technical knowledge. This hands-on experience taught me the importance of security in software development.',
+    story: 'Those years were spent learning how computers, networks, and security fit together, including hands-on troubleshooting and the responsibility that comes with technical access. That foundation still shows up in day-to-day IT support.',
     lesson: 'Knowledge comes with responsibility - use your skills to build, not destroy.'
   },
   {
@@ -58,7 +58,7 @@ const storyChapters = [
     title: 'Present Day',
     year: 'Present',
     image: '/images/aboutImage7InOffice.webp',
-    story: 'Today, I stand at the intersection of technology and entrepreneurship. As a software engineer and business strategist, I continue to build innovative solutions while leading ventures that make a positive impact. My journey continues to evolve as I embrace new challenges and opportunities.',
+    story: 'Today I provide IT support, websites for small businesses, and project coordination. I am Co-Founder and Executive Director of CEOTR Limited and Founder of PoshPOULE Farms Ltd, and I am open to remote work.',
     lesson: 'Growth never stops - every day brings new opportunities to learn and improve.'
   }
 ]

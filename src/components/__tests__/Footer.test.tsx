@@ -29,6 +29,7 @@ jest.mock('next/image', () => {
 // Mock lucide-react icons
 jest.mock('lucide-react', () => ({
   Twitter: () => <span data-testid="twitter-icon">🐦</span>,
+  Github: () => <span data-testid="github-icon">GitHub</span>,
   Linkedin: () => <span data-testid="linkedin-icon">💼</span>,
   Facebook: () => <span data-testid="facebook-icon">📘</span>,
   Instagram: () => <span data-testid="instagram-icon">📷</span>,
@@ -40,7 +41,7 @@ describe('Footer', () => {
     render(<Footer />)
 
     expect(screen.getByText('Chukwuka Emmanuel Ogugua')).toBeInTheDocument()
-    expect(screen.getByText('Software Engineer & Business Strategist')).toBeInTheDocument()
+    expect(screen.getByText('IT Support · Project Coordination · Business Operations')).toBeInTheDocument()
   })
 
   it('displays navigation links', () => {
@@ -56,10 +57,10 @@ describe('Footer', () => {
   it('displays service links', () => {
     render(<Footer />)
 
-    expect(screen.getByText('Web Development')).toBeInTheDocument()
-    expect(screen.getByText('Business Strategy')).toBeInTheDocument()
-    expect(screen.getByText('Consulting')).toBeInTheDocument()
-    expect(screen.getByText('Training')).toBeInTheDocument()
+    expect(screen.getByText('IT Support')).toBeInTheDocument()
+    expect(screen.getByText('Small-Business Websites')).toBeInTheDocument()
+    expect(screen.getByText('Project Coordination')).toBeInTheDocument()
+    expect(screen.getByText('Business Operations')).toBeInTheDocument()
   })
 
   it('displays contact information', () => {
@@ -67,7 +68,7 @@ describe('Footer', () => {
 
     expect(screen.getByText('Enugu, Nigeria')).toBeInTheDocument()
     expect(screen.getByText('+234 806 450 8595')).toBeInTheDocument()
-    expect(screen.getByText('emmachuka@gmail.com')).toBeInTheDocument()
+    expect(screen.getByText('e.ogugua.dev@gmail.com')).toBeInTheDocument()
   })
 
   it('renders social media icons', () => {

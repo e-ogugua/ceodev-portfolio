@@ -35,7 +35,7 @@ export function PortfolioHero() {
             </span>
           </h1>
           <p className="text-lg md:text-xl text-slate-300 mb-6 max-w-3xl mx-auto leading-relaxed">
-            Explore the intersection of my entrepreneurial vision and technical expertise. This page showcases successful business ventures where I&apos;ve driven strategic growth and built compelling brands, alongside innovative software development projects where I&apos;ve crafted modern digital solutions.
+            Ventures I founded or co-founded, alongside websites and tools built for small businesses and day-to-day operations.
           </p>
         </motion.div>
 
@@ -52,8 +52,8 @@ export function PortfolioHero() {
               <div className="w-14 h-14 bg-gradient-to-br from-blue-400 to-blue-600 rounded-full flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-transform duration-300">
                 <Code className="w-7 h-7 text-white" />
               </div>
-              <h3 className="text-base font-semibold text-slate-100 mb-1">Software Engineering</h3>
-              <p className="text-slate-300 text-xs">Full-stack development and technical innovation</p>
+              <h3 className="text-base font-semibold text-slate-100 mb-1">IT Support & Websites</h3>
+              <p className="text-slate-300 text-xs">Computer support and sites for small businesses</p>
             </div>
           </motion.div>
 
@@ -68,8 +68,8 @@ export function PortfolioHero() {
               <div className="w-14 h-14 bg-gradient-to-br from-purple-400 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-transform duration-300">
                 <TrendingUp className="w-7 h-7 text-white" />
               </div>
-              <h3 className="text-base font-semibold text-slate-100 mb-1">Business Strategy</h3>
-              <p className="text-slate-300 text-xs">Strategic planning and market development</p>
+              <h3 className="text-base font-semibold text-slate-100 mb-1">Project Coordination</h3>
+              <p className="text-slate-300 text-xs">Planning, contractors, and client follow-through</p>
             </div>
           </motion.div>
 
@@ -84,8 +84,8 @@ export function PortfolioHero() {
               <div className="w-14 h-14 bg-gradient-to-br from-green-400 to-green-600 rounded-full flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-transform duration-300">
                 <Users className="w-7 h-7 text-white" />
               </div>
-              <h3 className="text-base font-semibold text-slate-100 mb-1">Team Leadership</h3>
-              <p className="text-slate-300 text-xs">Building and managing high-performing teams</p>
+              <h3 className="text-base font-semibold text-slate-100 mb-1">Business Operations</h3>
+              <p className="text-slate-300 text-xs">Budgets, records, procurement, and day-to-day work</p>
             </div>
           </motion.div>
 
@@ -100,8 +100,8 @@ export function PortfolioHero() {
               <div className="w-14 h-14 bg-gradient-to-br from-orange-400 to-orange-600 rounded-full flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-transform duration-300">
                 <Lightbulb className="w-7 h-7 text-white" />
               </div>
-              <h3 className="text-base font-semibold text-slate-100 mb-1">Innovation</h3>
-              <p className="text-slate-300 text-xs">Creative solutions and forward-thinking approaches</p>
+              <h3 className="text-base font-semibold text-slate-100 mb-1">Founder-led Ventures</h3>
+              <p className="text-slate-300 text-xs">CEOTR Limited and PoshPOULE Farms Ltd</p>
             </div>
           </motion.div>
         </div>
@@ -129,7 +129,7 @@ export function PortfolioHero() {
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
             >
-              View Development Projects
+              View Web Projects
             </motion.button>
           </div>
         </motion.div>

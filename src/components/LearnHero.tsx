@@ -21,7 +21,7 @@ export function LearnHero() {
               </span>
             </h1>
             <p className="text-xl md:text-2xl text-slate-300 mb-8 max-w-4xl mx-auto leading-relaxed">
-              Dive deep into the world of software engineering, business strategy, and personal development. Explore curated insights, practical tutorials, and actionable knowledge from my journey as a full-stack developer and strategic business leader.
+              Notes from IT support, project coordination, and running CEOTR Limited and PoshPOULE Farms.
             </p>
           </motion.div>
 
@@ -38,8 +38,8 @@ export function LearnHero() {
               <div className="w-16 h-16 bg-gradient-to-br from-primary to-secondary rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
                 <Code className="w-8 h-8 text-white" />
               </div>
-              <h3 className="text-lg font-semibold text-white mb-2">Software Engineering</h3>
-              <p className="text-slate-400 text-sm">Modern development practices, frameworks, and best practices</p>
+              <h3 className="text-lg font-semibold text-white mb-2">IT Support</h3>
+              <p className="text-slate-400 text-sm">Computers, software, networks, and practical fixes</p>
             </div>
           </motion.div>
 
@@ -54,8 +54,8 @@ export function LearnHero() {
               <div className="w-16 h-16 bg-gradient-to-br from-secondary to-primary rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
                 <Briefcase className="w-8 h-8 text-white" />
               </div>
-              <h3 className="text-lg font-semibold text-white mb-2">Business Strategy</h3>
-              <p className="text-slate-400 text-sm">Entrepreneurial insights, market analysis, and growth strategies</p>
+              <h3 className="text-lg font-semibold text-white mb-2">Project Coordination</h3>
+              <p className="text-slate-400 text-sm">Planning work, people, and follow-through</p>
             </div>
           </motion.div>
 
@@ -70,40 +70,11 @@ export function LearnHero() {
               <div className="w-16 h-16 bg-gradient-to-br from-green-400 to-green-600 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
                 <Users className="w-8 h-8 text-white" />
               </div>
-              <h3 className="text-lg font-semibold text-white mb-2">Leadership & Growth</h3>
-              <p className="text-slate-400 text-sm">Personal development, team building, and career advancement</p>
+              <h3 className="text-lg font-semibold text-white mb-2">Business Operations</h3>
+              <p className="text-slate-400 text-sm">Records, budgets, and day-to-day delivery</p>
             </div>
           </motion.div>
         </div>
-
-        {/* Featured Stats */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.4 }}
-          viewport={{ once: true }}
-          className="grid grid-cols-2 md:grid-cols-4 gap-8"
-        >
-          <div className="text-center">
-            <div className="text-3xl md:text-4xl font-bold text-green-400 mb-2">50+</div>
-            <div className="text-gray-400 text-sm">Learning Resources</div>
-          </div>
-
-          <div className="text-center">
-            <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">6</div>
-            <div className="text-gray-400 text-sm">In-Depth Articles</div>
-          </div>
-
-          <div className="text-center">
-            <div className="text-3xl md:text-4xl font-bold text-purple-400 mb-2">1000+</div>
-            <div className="text-gray-400 text-sm">Lines of Code</div>
-          </div>
-
-          <div className="text-center">
-            <div className="text-3xl md:text-4xl font-bold text-orange-400 mb-2">24/7</div>
-            <div className="text-gray-400 text-sm">Available Access</div>
-          </div>
-        </motion.div>
 
         {/* CTA Section */}
         <motion.div
