@@ -11,7 +11,7 @@ const personas = [
     id: 0,
     title: 'IT Support',
     subtitle: 'Computers, software, and small-business websites',
-    description: 'Hands-on support for Windows and macOS, software setup, Wi-Fi, and websites for small businesses. Based in Enugu, Nigeria, and open to remote work.',
+    description: 'Hands-on support for Windows and macOS, software setup, Wi-Fi, and websites for small businesses. Based in Abuja, Nigeria, and open to remote work.',
     primaryCta: 'View My Work',
     primaryCtaLink: '/portfolio-ventures',
     secondaryCta: 'Learn More',
