@@ -56,7 +56,7 @@ const businessVentures = [
     image: '/images/Zereth-logo.jpeg',
     category: 'Food & Bakery',
     duration: '2023 – Present',
-    location: 'Abuja, Nigeria',
+    location: 'Enugu, Nigeria',
     impact: 'Led IT integration and digital transformation for bakery business operations',
     keyLearnings: ['Digital Transformation', 'Process Automation', 'Customer Experience'],
     website: 'https://zereth-cakes-hub.vercel.app/',
