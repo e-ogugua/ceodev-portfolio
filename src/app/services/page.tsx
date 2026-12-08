@@ -6,21 +6,20 @@ import { Footer } from '@/components/Footer'
 
 export const metadata: Metadata = {
   title: 'Services - Emmanuel Chukwuka Ogugua',
-  description: 'Professional services offered by Emmanuel Chukwuka Ogugua, including web development, business strategy consulting, training, and more. Explore how I can help your projects succeed.',
+  description: 'IT support, websites for small businesses, project coordination, and business operations support from Emmanuel Chukwuka Ogugua.',
   keywords: [
-    'Services', 'Web Development', 'Business Strategy', 'Consulting', 'Training',
-    'Software Engineering Services', 'Business Consulting', 'Tech Training',
-    'Emmanuel Ogugua Services', 'Full Stack Development Services'
+    'IT Support', 'Small Business Websites', 'Project Coordination', 'Business Operations',
+    'Emmanuel Ogugua', 'Remote Support', 'Enugu'
   ],
   openGraph: {
     title: 'Services - Emmanuel Chukwuka Ogugua',
-    description: 'Professional services including web development, business strategy, consulting, and training.',
+    description: 'IT support, websites for small businesses, and project coordination.',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Services - Emmanuel Chukwuka Ogugua',
-    description: 'Professional services including web development, business strategy, consulting, and training.',
+    description: 'IT support, websites for small businesses, and project coordination.',
   },
 }
 

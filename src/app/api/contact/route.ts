@@ -36,7 +36,7 @@ export async function POST(request: NextRequest) {
     // Email content
     const mailOptions = {
       from: process.env.ORDER_EMAIL_FROM || process.env.SMTP_USER, // e.ogugua.dev@gmail.com
-      to: process.env.ORDER_NOTIFICATIONS_EMAIL || 'emmachuka@gmail.com', // emmachuka@gmail.com
+      to: process.env.ORDER_NOTIFICATIONS_EMAIL || 'e.ogugua.dev@gmail.com',
       subject: `New Contact Form Submission - ${service || 'General Inquiry'}`,
       html: `
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; background: #1e293b; color: #e2e8f0; padding: 20px;">
@@ -110,7 +110,7 @@ export async function POST(request: NextRequest) {
 
           <div style="text-align: center; margin-top: 30px; padding-top: 20px; border-top: 1px solid #475569;">
             <p style="color: #64748b; font-size: 14px;">
-              Software Engineer & Business Strategist
+              IT Support · Project Coordination · Business Operations
             </p>
           </div>
         </div>

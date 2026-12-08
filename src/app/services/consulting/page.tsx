@@ -6,8 +6,8 @@ import { DynamicServiceContactForm } from '@/components/DynamicComponents'
 import { Footer } from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'Consulting Services | Emmanuel Chukwuka Ogugua',
-  description: 'Professional consulting services providing expert guidance on technology, business strategy, and digital transformation.',
+  title: 'IT Support | Emmanuel Chukwuka Ogugua',
+  description: 'Hands-on IT support: computer setup, software, Wi-Fi, and remote assistance for people and small teams.',
 }
 
 export default function ConsultingPage() {
@@ -33,15 +33,14 @@ export default function ConsultingPage() {
             </div>
 
             <h1 className="text-4xl sm:text-5xl font-bold text-white mb-6">
-              Professional
+              IT
               <span className="block text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-pink-600">
-                Consulting
+                Support
               </span>
             </h1>
 
             <p className="text-xl text-slate-300 mb-12 max-w-2xl mx-auto leading-relaxed">
-              Expert guidance and strategic advice to help you navigate complex challenges,
-              make informed decisions, and achieve your business objectives.
+              Computer setup, software configuration, Wi-Fi troubleshooting, and remote help for people who need something working again.
             </p>
           </div>
         </section>

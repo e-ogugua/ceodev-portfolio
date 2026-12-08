@@ -23,13 +23,13 @@ const businessVentures = [
   {
     id: 2,
     title: 'PoshPOULE Farms Ltd',
-    role: 'Executive Director',
+    role: 'Founder & Executive Director',
     description: 'Comprehensive e-commerce and ERP platform for PoshPOULE Farms Ltd, specializing in organic poultry, fresh eggs, vegetables, and farm-fresh produce with multi-currency support.',
     image: '/images/optimized/poshpoule-logo1.webp',
     category: 'Agriculture & E-commerce',
     duration: 'Sept 2014 – Present',
     location: 'Enugu, Nigeria',
-    impact: 'Streamlined operations to increase productivity by 20%, managed 10+ person team, achieved 30% revenue increase',
+    impact: 'Founded and ran poultry, egg, and crop production, including day-to-day operations, budgets, and digital record-keeping',
     keyLearnings: ['Operations Management', 'Team Leadership', 'Process Optimization'],
     website: 'https://poshpoule-farms.vercel.app',
     year: '2014'
@@ -43,7 +43,7 @@ const businessVentures = [
     category: 'Business & ERP',
     duration: 'Apr 2016 – Present',
     location: 'Enugu, Nigeria',
-    impact: 'Delivered construction and IT development projects worth ₦180M+, improved project delivery by 25%',
+    impact: 'Provides ICT services, technical support, websites, and project coordination for clients from Enugu',
     keyLearnings: ['Strategic Planning', 'Business Development', 'Corporate Innovation'],
     website: 'https://ceotr-ltd-erp-suite.vercel.app/',
     year: '2016'
@@ -239,35 +239,6 @@ export function BusinessVentures() {
           ))}
         </div>
 
-        {/* Summary Stats */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.4 }}
-          viewport={{ once: true }}
-          className="text-center mt-8"
-        >
-          <div className="inline-flex items-center space-x-6 bg-gradient-to-r from-slate-800/60 via-slate-800/50 to-slate-900/60 backdrop-blur-xl border border-slate-700/50 rounded-xl p-4">
-            <div className="text-center">
-              <div className="text-2xl font-bold text-purple-400 mb-1">{businessVentures.length}</div>
-              <div className="text-xs text-slate-300">Active Ventures</div>
-            </div>
-
-            <div className="w-px h-8 bg-slate-600/50"></div>
-
-            <div className="text-center">
-              <div className="text-2xl font-bold text-green-400 mb-1">10+</div>
-              <div className="text-xs text-slate-300">Years Experience</div>
-            </div>
-
-            <div className="w-px h-8 bg-slate-600/50"></div>
-
-            <div className="text-center">
-              <div className="text-2xl font-bold text-blue-400 mb-1">₦180M+</div>
-              <div className="text-xs text-slate-300">Projects Delivered</div>
-            </div>
-          </div>
-        </motion.div>
       </div>
     </section>
   )

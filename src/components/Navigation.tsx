@@ -12,6 +12,7 @@ import {
   Twitter,
   Facebook,
   Instagram,
+  Github,
   Home,
   User,
   Briefcase,
@@ -31,8 +32,9 @@ const navigationItems = [
 ]
 
 const socialLinks = [
-  { name: 'Twitter', href: 'https://twitter.com/emmachuka', icon: Twitter },
+  { name: 'GitHub', href: 'https://github.com/e-ogugua', icon: Github },
   { name: 'LinkedIn', href: 'https://www.linkedin.com/in/emmanuelogugua', icon: Linkedin },
+  { name: 'X', href: 'https://x.com/emmachuka', icon: Twitter },
   { name: 'Facebook', href: 'https://web.facebook.com/CEOICLtd/', icon: Facebook },
   { name: 'Instagram', href: 'https://www.instagram.com/ceo231/', icon: Instagram },
 ]
@@ -165,7 +167,7 @@ export function Navigation() {
               <div className="flex items-center space-x-2">
                 {/* Refined Social Icons */}
                 <div className="hidden md:flex items-center space-x-1">
-                  {socialLinks.slice(0, 3).map((social) => (
+                  {socialLinks.slice(0, 4).map((social) => (
                     <a
                       key={social.name}
                       href={social.href}
@@ -242,7 +244,7 @@ export function Navigation() {
                 <div className="pt-4 border-t border-slate-700">
                   <p className="px-3 text-xs font-medium text-slate-400 mb-3 uppercase tracking-wider">Connect</p>
                   <div className="flex justify-center space-x-2 px-3">
-                    {socialLinks.slice(0, 3).map((social) => (
+                    {socialLinks.slice(0, 4).map((social) => (
                       <a
                         key={social.name}
                         href={social.href}

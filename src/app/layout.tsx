@@ -20,15 +20,14 @@ import { ThemeProvider } from '@/components/ThemeProvider'
 
 export const metadata: Metadata = {
   title: {
-    default: 'Emmanuel Chukwuka Ogugua - Software Engineer & Business Strategist',
+    default: 'Emmanuel Chukwuka Ogugua - IT Support, Project Coordination & Business Operations',
     template: '%s | Emmanuel Chukwuka Ogugua'
   },
-  description: 'Professional software engineer and business strategist specializing in full-stack development, modern web applications, and entrepreneurial ventures. Explore innovative projects and strategic business solutions.',
+  description: 'IT support, websites for small businesses, and project coordination. Emmanuel Chukwuka Ogugua is Co-Founder and Executive Director of CEOTR Limited and Founder of PoshPOULE Farms Ltd, based in Enugu, Nigeria and open to remote work.',
   keywords: [
-    'Software Engineer', 'Business Strategist', 'Full Stack Developer', 'React Developer',
-    'Next.js Developer', 'TypeScript Developer', 'Entrepreneur', 'Web Development',
-    'Portfolio', 'Emmanuel Ogugua', 'CEO Portfolio', 'Tech Entrepreneur', 'Modern Web Apps',
-    'AI Integration', 'Machine Learning', 'Cloud Architecture', 'DevOps', 'Agile Development'
+    'IT Support', 'Project Coordination', 'Business Operations', 'Small Business Websites',
+    'Emmanuel Ogugua', 'CEOTR Limited', 'PoshPOULE Farms', 'Enugu', 'Remote IT Support',
+    'Portfolio', 'Computer Support', 'Website Updates'
   ],
   authors: [{ name: 'Emmanuel Chukwuka Ogugua' }],
   creator: 'Emmanuel Chukwuka Ogugua',
@@ -38,16 +37,16 @@ export const metadata: Metadata = {
     canonical: '/',
   },
   openGraph: {
-    title: 'Emmanuel Chukwuka Ogugua - Software Engineer & Business Strategist',
-    description: 'Professional software engineer and business strategist specializing in full-stack development, modern web applications, and entrepreneurial ventures.',
+    title: 'Emmanuel Chukwuka Ogugua - IT Support, Project Coordination & Business Operations',
+    description: 'IT support, websites for small businesses, and project coordination. Co-Founder and Executive Director of CEOTR Limited and Founder of PoshPOULE Farms Ltd.',
     url: 'https://ceodev.vercel.app',
-    siteName: 'CEO Portfolio',
+    siteName: 'Emmanuel Ogugua',
     images: [
       {
-        url: '/images/ceo-logo.png',
+        url: '/images/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'Emmanuel Chukwuka Ogugua - Software Engineer & Business Strategist Portfolio',
+        alt: 'Emmanuel Chukwuka Ogugua — IT Support, Project Coordination, and Business Operations',
       },
     ],
     locale: 'en_US',
@@ -55,9 +54,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Emmanuel Chukwuka Ogugua - Software Engineer & Business Strategist',
-    description: 'Professional software engineer and business strategist specializing in full-stack development and entrepreneurial ventures.',
-    images: ['/images/ceo-logo.png'],
+    title: 'Emmanuel Chukwuka Ogugua - IT Support, Project Coordination & Business Operations',
+    description: 'IT support, websites for small businesses, and project coordination from Enugu, Nigeria. Open to remote work.',
+    images: ['/images/og-image.png'],
     creator: '@emmachuka',
   },
   robots: {
@@ -70,9 +69,6 @@ export const metadata: Metadata = {
       'max-image-preview': 'large',
       'max-snippet': -1,
     },
-  },
-  verification: {
-    google: 'your-google-verification-code',
   },
   icons: {
     icon: '/images/ChukwukaEmmanuelOguguaLogo.png',
@@ -116,15 +112,17 @@ export default function RootLayout({
               '@type': 'Person',
               name: 'Emmanuel Chukwuka Ogugua',
               alternateName: 'CEO Emmanuel',
-              jobTitle: 'Software Engineer & Business Strategist',
-              description: 'Professional software engineer and business strategist specializing in full-stack development, modern web applications, and entrepreneurial ventures.',
+              jobTitle: 'IT Support, Project Coordination, and Business Operations',
+              description: 'Co-Founder and Executive Director of CEOTR Limited and Founder of PoshPOULE Farms Ltd. Provides IT support, websites for small businesses, and project coordination.',
               url: 'https://ceodev.vercel.app',
+              email: 'e.ogugua.dev@gmail.com',
+              telephone: '+2348064508595',
               sameAs: [
-                'https://twitter.com/emmachuka',
+                'https://x.com/emmachuka',
                 'https://www.linkedin.com/in/emmanuelogugua',
+                'https://github.com/e-ogugua',
                 'https://web.facebook.com/CEOICLtd/',
-                'https://www.instagram.com/ceo231/',
-                'https://github.com/e-ogugua'
+                'https://www.instagram.com/ceo231/'
               ],
               address: {
                 '@type': 'PostalAddress',
@@ -132,21 +130,16 @@ export default function RootLayout({
                 addressCountry: 'Nigeria'
               },
               knowsAbout: [
-                'Software Engineering',
-                'Business Strategy',
-                'Full Stack Development',
-                'React.js',
-                'Next.js',
-                'TypeScript',
-                'Entrepreneurship',
-                'Modern Web Development',
-                'AI Integration',
-                'Cloud Computing',
-                'DevOps'
+                'IT Support',
+                'Project Coordination',
+                'Business Operations',
+                'Website Development',
+                'Windows and macOS Support',
+                'Remote User Support'
               ],
               hasOccupation: {
                 '@type': 'Occupation',
-                name: 'Software Engineer & Business Strategist',
+                name: 'IT Support and Project Coordination',
                 occupationLocation: {
                   '@type': 'City',
                   name: 'Enugu, Nigeria'
@@ -154,18 +147,18 @@ export default function RootLayout({
               },
               alumniOf: {
                 '@type': 'EducationalOrganization',
-                name: 'University (Details Available on LinkedIn)'
+                name: 'Federal University of Technology Owerri'
               },
               worksFor: [
                 {
                   '@type': 'Organization',
-                  name: 'CEOTR Ltd',
-                  url: 'https://ceotr-ltd.com'
+                  name: 'CEOTR Limited',
+                  url: 'https://ceotr-ltd-erp-suite.vercel.app/'
                 },
                 {
                   '@type': 'Organization',
                   name: 'PoshPOULE Farms Ltd',
-                  url: 'https://poshpoule-farms.com'
+                  url: 'https://poshpoule-farms.vercel.app'
                 }
               ]
             })

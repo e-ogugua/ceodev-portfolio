@@ -97,7 +97,7 @@ const developmentProjects = [
       'Community forums and leaderboards',
       'Search and filter functionality'
     ],
-    liveUrl: 'https://codementor-academy-hwmazanzv-emmanuel-c-oguguas-projects.vercel.app/',
+    liveUrl: 'https://codementor-academy.vercel.app',
     githubUrl: 'https://github.com/e-ogugua/codementor-academy',
     year: '2024'
   },
@@ -117,7 +117,7 @@ const developmentProjects = [
       'Admin dashboard for content management'
     ],
     liveUrl: 'https://jepligom-ministry-portal.vercel.app/',
-    githubUrl: 'https://github.com/e-ogugua/JepligomMinistryPortal',
+    githubUrl: '',
     year: '2024'
   }
 ]
@@ -134,7 +134,7 @@ export function DevelopmentPortfolio() {
           className="text-center mb-10"
         >
           <h2 className="text-3xl md:text-4xl font-bold text-slate-100 mb-4">
-            Software Engineering{' '}
+            Web{' '}
             <span className="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">
               Portfolio
             </span>
@@ -254,16 +254,18 @@ export function DevelopmentPortfolio() {
                     </motion.button>
                   </Link>
 
-                  <Link href={project.githubUrl} target="_blank" className="flex-1">
-                    <motion.button
-                      className="w-full border border-slate-600/50 hover:border-slate-500/70 hover:bg-gradient-to-r hover:from-slate-700/20 hover:to-slate-600/20 text-slate-300 hover:text-white px-3 py-2 rounded-lg text-sm font-medium flex items-center justify-center gap-2 transition-all duration-200 backdrop-blur-sm bg-slate-800/20"
-                      whileHover={{ scale: 1.02 }}
-                      whileTap={{ scale: 0.98 }}
-                    >
-                      <Github size={14} />
-                      Code
-                    </motion.button>
-                  </Link>
+                  {project.githubUrl ? (
+                    <Link href={project.githubUrl} target="_blank" className="flex-1">
+                      <motion.button
+                        className="w-full border border-slate-600/50 hover:border-slate-500/70 hover:bg-gradient-to-r hover:from-slate-700/20 hover:to-slate-600/20 text-slate-300 hover:text-white px-3 py-2 rounded-lg text-sm font-medium flex items-center justify-center gap-2 transition-all duration-200 backdrop-blur-sm bg-slate-800/20"
+                        whileHover={{ scale: 1.02 }}
+                        whileTap={{ scale: 0.98 }}
+                      >
+                        <Github size={14} />
+                        Code
+                      </motion.button>
+                    </Link>
+                  ) : null}
                 </div>
               </div>
 

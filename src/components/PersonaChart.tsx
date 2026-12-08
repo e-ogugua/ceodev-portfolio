@@ -1,14 +1,13 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import Image from 'next/image'
 
 export function PersonaChart() {
   return (
     <section className="py-12 bg-slate-900/50">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
-          {/* Left Panel - Software Engineer */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+          {/* Left Panel - IT Support */}
           <motion.div
             initial={{ opacity: 0, x: -20 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -18,54 +17,33 @@ export function PersonaChart() {
           >
             <div className="bg-slate-800/95 backdrop-blur-sm border border-slate-700/70 rounded-lg p-5 shadow-lg hover:shadow-xl transition-all duration-300">
               <div className="flex items-center justify-between mb-3">
-                <h3 className="text-lg font-bold text-slate-100">Software Engineer</h3>
-                <div className="text-2xl font-bold text-primary">65%</div>
+                <h3 className="text-lg font-bold text-slate-100">IT Support & Websites</h3>
               </div>
 
               <div className="space-y-1.5 mb-3">
                 <div className="flex items-center text-slate-300">
                   <div className="w-1.5 h-1.5 bg-primary rounded-full mr-2 flex-shrink-0"></div>
-                  <span className="text-xs">Full-Stack Development</span>
+                  <span className="text-xs">Computer setup, software, and Wi-Fi</span>
                 </div>
                 <div className="flex items-center text-slate-300">
                   <div className="w-1.5 h-1.5 bg-primary rounded-full mr-2 flex-shrink-0"></div>
-                  <span className="text-xs">UI/UX Implementation</span>
+                  <span className="text-xs">Remote support for business users</span>
                 </div>
                 <div className="flex items-center text-slate-300">
                   <div className="w-1.5 h-1.5 bg-primary rounded-full mr-2 flex-shrink-0"></div>
-                  <span className="text-xs">System Architecture</span>
+                  <span className="text-xs">Websites for small businesses</span>
                 </div>
               </div>
 
               <div className="p-2 bg-slate-700/60 rounded border border-slate-600/50">
                 <p className="text-slate-200 text-xs italic">
-                  &quot;Building robust, scalable, and intuitive digital solutions.&quot;
+                  &quot;Practical support that gets a computer, a connection, or a page working.&quot;
                 </p>
               </div>
             </div>
           </motion.div>
 
-          {/* Enhanced Pie Chart - Center (Larger) */}
-          <motion.div
-            initial={{ opacity: 0, scale: 0.8 }}
-            whileInView={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.6, delay: 0.3 }}
-            viewport={{ once: true }}
-            className="lg:col-span-1 flex justify-center"
-          >
-            <div className="relative w-80 h-80 lg:w-96 lg:h-96">
-              <Image
-                src="/images/aboutImagePieChartSection.png"
-                alt="Expertise distribution: 65% Software Engineering, 35% Business Strategy"
-                fill
-                sizes="(max-width: 1024px) 320px, 384px"
-                className="w-full h-full object-contain drop-shadow-2xl"
-                priority
-              />
-            </div>
-          </motion.div>
-
-          {/* Right Panel - Business Strategist */}
+          {/* Right Panel - Operations */}
           <motion.div
             initial={{ opacity: 0, x: 20 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -75,28 +53,27 @@ export function PersonaChart() {
           >
             <div className="bg-slate-800/95 backdrop-blur-sm border border-slate-700/70 rounded-lg p-5 shadow-lg hover:shadow-xl transition-all duration-300">
               <div className="flex items-center justify-between mb-3">
-                <h3 className="text-lg font-bold text-slate-100">Business Strategist</h3>
-                <div className="text-2xl font-bold text-secondary">35%</div>
+                <h3 className="text-lg font-bold text-slate-100">Coordination & Operations</h3>
               </div>
 
               <div className="space-y-1.5 mb-3">
                 <div className="flex items-center text-slate-300">
                   <div className="w-1.5 h-1.5 bg-secondary rounded-full mr-2 flex-shrink-0"></div>
-                  <span className="text-xs">Brand Strategy</span>
+                  <span className="text-xs">Project planning and follow-through</span>
                 </div>
                 <div className="flex items-center text-slate-300">
                   <div className="w-1.5 h-1.5 bg-secondary rounded-full mr-2 flex-shrink-0"></div>
-                  <span className="text-xs">Market Analysis</span>
+                  <span className="text-xs">Budgets, procurement, and records</span>
                 </div>
                 <div className="flex items-center text-slate-300">
                   <div className="w-1.5 h-1.5 bg-secondary rounded-full mr-2 flex-shrink-0"></div>
-                  <span className="text-xs">Strategic Planning</span>
+                  <span className="text-xs">Client communication</span>
                 </div>
               </div>
 
               <div className="p-2 bg-slate-700/60 rounded border border-slate-600/50">
                 <p className="text-slate-200 text-xs italic">
-                  &quot;Driving business growth through strategic vision.&quot;
+                  &quot;Co-Founder of CEOTR Limited and Founder of PoshPOULE Farms Ltd.&quot;
                 </p>
               </div>
             </div>

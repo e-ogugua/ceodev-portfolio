@@ -1,7 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import { Linkedin, Twitter, Facebook, Instagram, ExternalLink } from 'lucide-react'
+import { Linkedin, Twitter, Facebook, Instagram, ExternalLink, Github } from 'lucide-react'
 import Image from 'next/image'
 
 const footerNavigation = [
@@ -13,15 +13,16 @@ const footerNavigation = [
 ]
 
 const servicesNavigation = [
-  { name: 'Web Development', href: '/services/web-development' },
-  { name: 'Business Strategy', href: '/services/business-strategy' },
-  { name: 'Consulting', href: '/services/consulting' },
-  { name: 'Training', href: '/services/training' },
+  { name: 'IT Support', href: '/services/consulting' },
+  { name: 'Small-Business Websites', href: '/services/web-development' },
+  { name: 'Project Coordination', href: '/services/business-strategy' },
+  { name: 'Business Operations', href: '/services/training' },
 ]
 
 const socialLinks = [
-  { name: 'Twitter', href: 'https://twitter.com/emmachuka', icon: Twitter },
+  { name: 'GitHub', href: 'https://github.com/e-ogugua', icon: Github },
   { name: 'LinkedIn', href: 'https://www.linkedin.com/in/emmanuelogugua', icon: Linkedin },
+  { name: 'X', href: 'https://x.com/emmachuka', icon: Twitter },
   { name: 'Facebook', href: 'https://web.facebook.com/CEOICLtd/', icon: Facebook },
   { name: 'Instagram', href: 'https://www.instagram.com/ceo231/', icon: Instagram },
 ]
@@ -49,7 +50,7 @@ export function Footer() {
                   <p className="text-white font-bold text-lg leading-tight">
                     Chukwuka Emmanuel Ogugua
                   </p>
-                  <p className="text-slate-400 font-medium text-sm">Software Engineer & Business Strategist</p>
+                  <p className="text-slate-400 font-medium text-sm">IT Support · Project Coordination · Business Operations</p>
                 </div>
               </div>
             </Link>
@@ -127,8 +128,8 @@ export function Footer() {
               <a href="tel:+2348064508595" className="hover:text-white transition-colors duration-200 font-medium">
                 +234 806 450 8595
               </a>
-              <a href="mailto:emmachuka@gmail.com" className="hover:text-white transition-colors duration-200 font-medium block mt-1">
-                emmachuka@gmail.com
+              <a href="mailto:e.ogugua.dev@gmail.com" className="hover:text-white transition-colors duration-200 font-medium block mt-1">
+                e.ogugua.dev@gmail.com
               </a>
             </div>
           </div>

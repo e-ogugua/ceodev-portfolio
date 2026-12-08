@@ -285,11 +285,11 @@ export function ContactForm() {
                 className="w-full px-3 py-2 bg-slate-800/50 border border-slate-700/50 rounded text-white placeholder-slate-500 focus:outline-none focus:ring-1 focus:ring-blue-500 focus:border-transparent text-sm"
               >
                 <option value="">Select service</option>
-                <option value="web-development">Web Development</option>
-                <option value="custom-solution">Custom Project</option>
-                <option value="technical-consulting">Technical Consulting</option>
-                <option value="team-training">Team Training</option>
-                <option value="ongoing-support">Ongoing Support</option>
+                <option value="it-support">IT Support</option>
+                <option value="small-business-website">Website for a small business</option>
+                <option value="project-coordination">Project Coordination</option>
+                <option value="business-operations">Business Operations</option>
+                <option value="other">Something else</option>
               </select>
             </div>
           </div>
@@ -297,7 +297,7 @@ export function ContactForm() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
             <div>
               <label htmlFor="budget" className="block text-xs font-medium text-slate-300 mb-1">
-                Budget Range
+                Engagement
               </label>
               <select
                 id="budget"
@@ -306,12 +306,11 @@ export function ContactForm() {
                 onChange={handleInputChange}
                 className="w-full px-3 py-2 bg-slate-800/50 border border-slate-700/50 rounded text-white placeholder-slate-500 focus:outline-none focus:ring-1 focus:ring-blue-500 focus:border-transparent text-sm"
               >
-                <option value="">Select budget</option>
-                <option value="under-5k">Under $5,000</option>
-                <option value="5k-15k">$5,000 - $15,000</option>
-                <option value="15k-50k">$15,000 - $50,000</option>
-                <option value="50k-100k">$50,000 - $100,000</option>
-                <option value="over-100k">$100,000+</option>
+                <option value="">How should we start?</option>
+                <option value="one-task">A single task or fix</option>
+                <option value="ongoing">Ongoing support</option>
+                <option value="project">A defined project</option>
+                <option value="discuss">Let&apos;s discuss</option>
               </select>
             </div>
 

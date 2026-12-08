@@ -194,7 +194,7 @@ Goals & Objectives: ${formData.goals || 'Not specified'}
 
 Technical Requirements: ${formData.technicalRequirements || 'Not specified'}
 
-Budget Range: ${formData.budget}
+Engagement: ${formData.budget}
 Timeline: ${formData.timeline}
           `.trim()
         }),
@@ -299,8 +299,8 @@ Timeline: ${formData.timeline}
                 <AlertCircle className="w-5 h-5 text-red-400 mr-3 flex-shrink-0" />
                 <span className="text-red-400">
                   Failed to send message. Please try again or contact me directly at{' '}
-                  <a href="mailto:emmachuka@gmail.com" className="underline">
-                    emmachuka@gmail.com
+                  <a href="mailto:e.ogugua.dev@gmail.com" className="underline">
+                    e.ogugua.dev@gmail.com
                   </a>
                 </span>
                 <button
@@ -373,7 +373,7 @@ Timeline: ${formData.timeline}
 
             <div>
               <label htmlFor="budget" className="block text-sm font-medium text-slate-300 mb-2">
-                Budget Range <span className="text-red-400">*</span>
+                Engagement <span className="text-red-400">*</span>
               </label>
               <select
                 id="budget"
@@ -383,13 +383,11 @@ Timeline: ${formData.timeline}
                 className="w-full px-4 py-3 bg-slate-800/50 border border-slate-700/50 rounded-lg text-white focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
                 required
               >
-                <option value="">Select your budget range</option>
-                <option value="under-5k">Under $5,000</option>
-                <option value="5k-15k">$5,000 - $15,000</option>
-                <option value="15k-50k">$15,000 - $50,000</option>
-                <option value="50k-100k">$50,000 - $100,000</option>
-                <option value="100k-250k">$100,000 - $250,000</option>
-                <option value="over-250k">$250,000+</option>
+                <option value="">How should we start?</option>
+                <option value="one-task">A single task or fix</option>
+                <option value="ongoing">Ongoing support</option>
+                <option value="project">A defined project</option>
+                <option value="discuss">Let&apos;s discuss</option>
                 <option value="discuss">Let&apos;s discuss</option>
               </select>
             </div>

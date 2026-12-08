@@ -7,79 +7,71 @@ import Link from 'next/link'
 const services = [
   {
     id: 1,
-    title: 'Custom Development',
-    description: 'Bespoke software solutions tailored to your specific business needs. From web applications to mobile apps, I build scalable, maintainable code that grows with your business.',
-    icon: Code,
-    link: 'custom-development',
-    features: [
-      'Full-stack web applications',
-      'Mobile app development',
-      'API development & integration',
-      'Database design & optimization',
-      'Performance optimization',
-      'Code review & refactoring'
-    ],
-    startingPrice: 'From $2,500',
-    timeline: '2-8 weeks',
-    gradient: 'from-blue-500 to-cyan-500',
-    bgGradient: 'from-blue-900/20 to-cyan-900/20'
-  },
-  {
-    id: 2,
-    title: 'Technical Consulting',
-    description: 'Strategic technology guidance to help you make informed decisions about your tech stack, architecture, and development processes. Get expert advice on scaling and optimization.',
-    icon: TrendingUp,
+    title: 'IT Support',
+    description: 'Hands-on help with computer setup, software, Wi-Fi, and everyday technical problems for people and small teams, including remote support.',
+    icon: Headphones,
     link: 'consulting',
     features: [
-      'Technology stack evaluation',
-      'Architecture planning',
-      'Performance audits',
-      'Security assessments',
-      'Scalability planning',
-      'Tech strategy roadmap'
+      'Windows and macOS setup',
+      'Software installation and configuration',
+      'Internet and Wi-Fi troubleshooting',
+      'Remote user assistance',
+      'Routine maintenance',
+      'Clear notes on what was done'
     ],
-    startingPrice: 'From $150/hr',
-    timeline: '1-4 weeks',
     gradient: 'from-purple-500 to-pink-500',
     bgGradient: 'from-purple-900/20 to-pink-900/20'
   },
   {
-    id: 3,
-    title: 'Team Training',
-    description: 'Comprehensive training programs to upskill your development team. From modern JavaScript frameworks to software architecture patterns, ensure your team stays current.',
-    icon: Users,
-    link: 'training',
+    id: 2,
+    title: 'Websites for Small Businesses',
+    description: 'Straightforward websites and updates for small businesses, built and maintained with HTML, CSS, and basic JavaScript.',
+    icon: Code,
+    link: 'web-development',
     features: [
-      'React/Next.js workshops',
-      'TypeScript fundamentals',
-      'Modern CSS techniques',
-      'Git workflows & collaboration',
-      'Code quality & testing',
-      'Performance optimization'
+      'New small-business websites',
+      'Content and page updates',
+      'HTML, CSS, and basic JavaScript',
+      'Simple contact and enquiry forms',
+      'Mobile-friendly layouts',
+      'Help publishing updates'
     ],
-    startingPrice: 'From $800/session',
-    timeline: '1-5 days',
-    gradient: 'from-green-500 to-emerald-500',
-    bgGradient: 'from-green-900/20 to-emerald-900/20'
+    gradient: 'from-blue-500 to-cyan-500',
+    bgGradient: 'from-blue-900/20 to-cyan-900/20'
+  },
+  {
+    id: 3,
+    title: 'Project Coordination',
+    description: 'Planning, task breakdown, and follow-through with clients, workers, and contractors so agreed work actually gets delivered.',
+    icon: TrendingUp,
+    link: 'business-strategy',
+    features: [
+      'Project planning and deadlines',
+      'Coordinating workers and contractors',
+      'Client communication',
+      'Requirements and documentation',
+      'Progress check-ins',
+      'Practical recommendations'
+    ],
+    gradient: 'from-orange-500 to-red-500',
+    bgGradient: 'from-orange-900/20 to-red-900/20'
   },
   {
     id: 4,
-    title: 'Business Strategy',
-    description: 'Strategic business consulting to help you develop growth strategies, market positioning, and operational excellence for sustainable business success.',
-    icon: Headphones,
-    link: 'business-strategy',
+    title: 'Business Operations',
+    description: 'Day-to-day operational support: records, budgets, procurement, and the admin that keeps a small business moving.',
+    icon: Users,
+    link: 'training',
     features: [
-      'Business model analysis',
-      'Growth strategy development',
-      'Market research & analysis',
-      'Competitive positioning',
-      'Operational optimization',
-      'Strategic planning'
+      'Budgets and expense tracking',
+      'Procurement coordination',
+      'Inventory and stock records',
+      'Digital record-keeping',
+      'Professional correspondence',
+      'Process improvements'
     ],
-    startingPrice: 'From $200/hr',
-    timeline: '2-6 weeks',
-    gradient: 'from-orange-500 to-red-500',
-    bgGradient: 'from-orange-900/20 to-red-900/20'
+    gradient: 'from-green-500 to-emerald-500',
+    bgGradient: 'from-green-900/20 to-emerald-900/20'
   }
 ]
 
@@ -101,7 +93,7 @@ export function ServicesSection() {
             </span>
           </h2>
           <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-            Professional services tailored to help you build, scale, and maintain exceptional digital products
+            IT support, websites for small businesses, and project coordination
           </p>
         </motion.div>
 
@@ -126,11 +118,7 @@ export function ServicesSection() {
                     <h3 className="text-2xl font-bold text-white mb-1">
                       {service.title}
                     </h3>
-                    <div className="flex items-center space-x-4 text-sm text-gray-300">
-                      <span>{service.startingPrice}</span>
-                      <span>•</span>
-                      <span>{service.timeline}</span>
-                    </div>
+                    <p className="text-sm text-gray-300">Talk through what you need</p>
                   </div>
                 </div>
 

@@ -6,8 +6,8 @@ import { DynamicServiceContactForm } from '@/components/DynamicComponents'
 import { Footer } from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'Custom Development Services | Emmanuel Chukwuka Ogugua',
-  description: 'Bespoke software development solutions tailored to your unique business requirements with modern technologies and scalable architectures.',
+  title: 'Website Updates | Emmanuel Chukwuka Ogugua',
+  description: 'Practical website updates and small fixes for businesses that need a page changed or a simple web task finished.',
 }
 
 export default function CustomDevelopmentPage() {
@@ -33,15 +33,14 @@ export default function CustomDevelopmentPage() {
             </div>
 
             <h1 className="text-4xl sm:text-5xl font-bold text-white mb-6">
-              Custom Software
+              Practical Website
               <span className="block text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-purple-600">
-                Development
+                Updates
               </span>
             </h1>
 
             <p className="text-xl text-slate-300 mb-12 max-w-2xl mx-auto leading-relaxed">
-              Tailored software solutions built from the ground up to solve your unique business challenges.
-              From concept to deployment, I create scalable, maintainable applications that grow with your business.
+              Small, specific website changes and fixes for businesses that need a page updated or a straightforward web task completed.
             </p>
           </div>
         </section>

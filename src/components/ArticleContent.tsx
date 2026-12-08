@@ -125,7 +125,7 @@ export function ArticleContent({ slug }: ArticleContentProps) {
                   </div>
                   <div>
                     <div className="text-white font-semibold">{article.author}</div>
-                    <div className="text-gray-400 text-sm">Author & Software Engineer</div>
+                    <div className="text-gray-400 text-sm">IT Support & Project Coordination</div>
                   </div>
                 </div>
 
@@ -207,7 +207,7 @@ export function ArticleContent({ slug }: ArticleContentProps) {
               <div>
                 <h3 className="text-lg font-semibold text-white mb-2">Written by {article.author}</h3>
                 <p className="text-gray-400">
-                  Software Engineer & Business Strategist passionate about creating innovative solutions and driving growth.
+                  IT support, project coordination, and business operations. Co-Founder of CEOTR Limited and Founder of PoshPOULE Farms Ltd.
                 </p>
               </div>
 

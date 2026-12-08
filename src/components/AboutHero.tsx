@@ -26,11 +26,11 @@ export function AboutHero() {
 
             <div className="space-y-1.5 text-sm text-slate-300 leading-relaxed">
               <p>
-                I bridge complex technical solutions with strategic business growth, crafting innovative digital experiences and driving entrepreneurial ventures.
+                I am an IT support and operations professional in Enugu, Nigeria, open to remote work. I am Co-Founder and Executive Director of CEOTR Limited and Founder of PoshPOULE Farms Ltd.
               </p>
 
               <p>
-                Since 2005, I&apos;ve solved problems with simple, beautiful, and intuitive designs.
+                Day to day that means computer and software support, websites for small businesses, and coordinating people, records, and project work.
               </p>
             </div>
 
