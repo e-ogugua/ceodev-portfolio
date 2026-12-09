@@ -32,7 +32,7 @@ const businessVentures = [
     impact: 'Founded and ran poultry, egg, and crop production, including day-to-day operations, budgets, and digital record-keeping',
     keyLearnings: ['Operations Management', 'Team Leadership', 'Process Optimization'],
     website: 'https://poshpoule-farms.vercel.app',
-    year: '2014'
+    year: '2015'
   },
   {
     id: 3,

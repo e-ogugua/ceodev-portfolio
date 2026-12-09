@@ -121,7 +121,7 @@ export default function RootLayout({
                 'https://x.com/emmachuka',
                 'https://www.linkedin.com/in/emmanuelogugua',
                 'https://github.com/e-ogugua',
-                'https://web.facebook.com/CEOICLtd/',
+                'https://www.facebook.com/CeotrLtd',
                 'https://www.instagram.com/ceo231/'
               ],
               address: {
