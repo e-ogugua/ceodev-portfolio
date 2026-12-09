@@ -35,7 +35,7 @@ const socialLinks = [
   { name: 'GitHub', href: 'https://github.com/e-ogugua', icon: Github },
   { name: 'LinkedIn', href: 'https://www.linkedin.com/in/emmanuelogugua', icon: Linkedin },
   { name: 'X', href: 'https://x.com/emmachuka', icon: Twitter },
-  { name: 'Facebook', href: 'https://web.facebook.com/CEOICLtd/', icon: Facebook },
+  { name: 'Facebook', href: 'https://www.facebook.com/CeotrLtd', icon: Facebook },
   { name: 'Instagram', href: 'https://www.instagram.com/ceo231/', icon: Instagram },
 ]
 

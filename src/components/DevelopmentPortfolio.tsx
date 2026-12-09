@@ -23,7 +23,7 @@ const developmentProjects = [
     ],
     liveUrl: 'https://emmanuelos.vercel.app/',
     githubUrl: 'https://github.com/e-ogugua/emmanuelos',
-    year: '2024'
+    year: '2025'
   },
   {
     id: 2,
@@ -41,8 +41,8 @@ const developmentProjects = [
       'Professional reporting tools'
     ],
     liveUrl: 'https://farm-track-gamma.vercel.app/dashboard/',
-    githubUrl: 'https://github.com/e-ogugua/farmtrack',
-    year: '2024'
+    githubUrl: 'https://github.com/e-ogugua/farmtrack-app',
+    year: '2025'
   },
   {
     id: 3,
@@ -61,7 +61,7 @@ const developmentProjects = [
     ],
     liveUrl: 'https://bible-game-hub.vercel.app/',
     githubUrl: 'https://github.com/e-ogugua/bible-game-hub',
-    year: '2024'
+    year: '2025'
   },
   {
     id: 4,
@@ -80,7 +80,7 @@ const developmentProjects = [
     ],
     liveUrl: 'https://financeflow-pro.vercel.app/',
     githubUrl: 'https://github.com/e-ogugua/financeflow-pro',
-    year: '2024'
+    year: '2025'
   },
   {
     id: 5,
@@ -99,7 +99,7 @@ const developmentProjects = [
     ],
     liveUrl: 'https://codementor-academy.vercel.app',
     githubUrl: 'https://github.com/e-ogugua/codementor-academy',
-    year: '2024'
+    year: '2025'
   },
   {
     id: 6,
@@ -118,7 +118,7 @@ const developmentProjects = [
     ],
     liveUrl: 'https://jepligom-ministry-portal.vercel.app/',
     githubUrl: '',
-    year: '2024'
+    year: '2025'
   }
 ]
 
