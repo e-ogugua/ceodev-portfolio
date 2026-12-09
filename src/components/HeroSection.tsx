@@ -139,7 +139,7 @@ export function HeroSection() {
                   key={persona.id}
                   type="button"
                   onClick={() => handlePersonaChange(index)}
-                  className={`h-3 w-3 rounded-full transition-all duration-300 ${
+                  className={`relative before:absolute before:-inset-y-4 before:-inset-x-1 before:content-[''] h-3 w-3 rounded-full transition-all duration-300 ${
                     index === currentPersona
                       ? 'scale-125 bg-gradient-to-r from-primary to-secondary'
                       : 'bg-white/40 hover:bg-white/70'
