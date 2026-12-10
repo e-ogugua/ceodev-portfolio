@@ -29,7 +29,7 @@ export async function POST(request: NextRequest) {
       secure: false, // true for 465, false for other ports
       auth: {
         user: process.env.SMTP_USER, // e.ogugua.dev@gmail.com
-        pass: process.env.SMTP_PASS, // zrazkyqliynbqqze
+        pass: process.env.SMTP_PASS,
       },
     })
 
